@@ -5,8 +5,8 @@ http://<service address>:<service port>/json_rpc
 ```
 
 Where:
-* <service address> is the IP of the RPC Wallet. On the local machine it is either 127.0.0.1 or localhost.
-* <service port> is the RPC Wallet bind port. Default port is 7220. The port can be rebinded in the config file.
+* service address is the IP of the RPC Wallet. On the local machine it is either 127.0.0.1 or localhost.
+* service port is the RPC Wallet bind port. Default port is 7220. The port can be rebinded in the config file.
 
 ==Reset==
 
